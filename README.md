@@ -60,17 +60,6 @@ Backend de uma plataforma de RPG de mesa online. Sistema de fichas com cálculo 
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=RokaiDeveloper&show_icons=true&theme=dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=f0a500&icon_color=f0a500"/>
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RokaiDeveloper&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=f0a500"/>
-
-</div>
-
----
-
 <div align="center">
 
 ![Visitor Count](https://komarev.com/ghpvc/?username=RokaiDeveloper&color=f0a500&style=flat-square&label=Profile+Views)
