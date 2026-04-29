@@ -47,6 +47,14 @@ Backend developer — curioso por natureza, movido por problemas que valem a pen
 ```
 
 ---
+## 📊 Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=RokaiDeveloper&show_icons=true&theme=dark&count_private=true)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=RokaiDeveloper&layout=compact&theme=dark)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=RokaiDeveloper&theme=dark)
+
 
 ## 🚀 Projeto em destaque / Featured project
 
